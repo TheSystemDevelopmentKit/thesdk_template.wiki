@@ -13,6 +13,8 @@ The object can contain almost anything, but it shoulld follow two principles.
 2. Object, i.e. isntance of a class has a method that takes the value of an input pointer, manipulates it and assigns it to the value of the output pointer.
 This make is possible to first implement the connections between the objects, i.e. system components, and then pass the signals by calling the run methods of the objects in controlled order.
 
+Reader is strongly encouraged to clone the repo and to run the simulations as described in the README. That is a simple example case in were a chain of inverters is simulated with python, verilog, and vhdl. Even you would not have access to rtl simulator, the python example is sufficient to demonstrate the operation principles of TheSDK.
+
 ### Measurements
 After the circuit or system is manufactured, it is intended that the signal sources and analyzers are replaces with measurement equipment, and the same tests are carried out for the actual hardware within the same framework.
 

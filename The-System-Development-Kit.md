@@ -37,7 +37,7 @@ Being newbie in software project management. I currently propose two annual majo
 
 For details, check [Release 1.1 project](https://github.com/orgs/TheSystemDevelopmentKit/projects/1)
 
-## A bit longer term term roadmap
+## A bit longer term roadmap
 * (File) IO wrapper generators for rtl and analog simulators.
 * Server based RTL simulation enabling single-sample push-pull and multi-tool feedback simulations.
 * Collection of _general_ building blocks at least for sources and analyzers.

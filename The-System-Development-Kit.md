@@ -27,7 +27,7 @@ Most of the developement has been carried out for Python v3.6
 Matlab is in principle supported but because of limited resources, the matlab classes are really in their infancy.
 
 ## Release schedule
-Being newbie in software project management. I currently propose two annual major release dates: Janauary 16, and June 14
+Two annual release dates are currently planned: January 16, and June 14.
 
 ## Roadmap for the next major release is roughly
 * Support for Eldo circuit simulator

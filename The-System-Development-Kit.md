@@ -37,5 +37,5 @@ Being newbie in software project management. I currently propose two annual majo
 * (File) IO wrapper generators for rtl and analog simulators.
 * Server based RTL simulation enabling single-sample push-pull and multi-tool feedback simulations.
 * Collection of _general_ building blocks at least for sources and analyzers.
-* Implementation sharing. In principle, any block following the TheSDK module structure shouldbe pluggable to any TheSDK system descriptiopn.
+* Implementation sharing. In principle, any block following the TheSDK module structure should be pluggable to any TheSDK system description.
 

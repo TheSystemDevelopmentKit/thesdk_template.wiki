@@ -1,5 +1,5 @@
 # What is The System Development kit
-TheSDK is a development and testing framework for electronic systems. It is primarily targeted for design and testing of integrated circuits and Systems on Chip (SoC's). The operation principle of TheSDK is depicted in the Figure below.
+TheSDK is a development and testing framework for electronic systems. It is primarily targeted for design and testing of integrated circuits and Systems on Chip (SoC's). The operation principle of TheSDK is depicted below.
 
 ![TheSDK block diagram](https://github.com/TheSystemDevelopmentKit/thesdk_template/blob/master/doc/Pics/bitmaps/TheSDK_block_diagram.png)
 

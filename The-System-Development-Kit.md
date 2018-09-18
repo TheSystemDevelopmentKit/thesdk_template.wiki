@@ -20,7 +20,7 @@ This make is possible to first implement the connections between the objects, i.
 Reader is strongly encouraged to clone the repository and to run the simulations as described in the README. That is a simple example case in were a chain of inverters is simulated with python, verilog, and vhdl. Even you would not have access to rtl simulator, the python example is sufficient to demonstrate the operation principles of TheSDK.
 
 ## System modeling and design exploration
-It is eveident that high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator [BAG](https://github.com/ucb-art) and [Chisel3](https://github.com/freechipsproject/chisel3) RTL generators to enable closed-loop design optimization and desing exploration with real hardware.
+It is evident that high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator [BAG](https://github.com/ucb-art) and [Chisel3](https://github.com/freechipsproject/chisel3) RTL generators to enable closed-loop design optimization and desing exploration with real hardware.
 
 ## Project status in brief
 Most of the developement has been carried out for Python v3.6

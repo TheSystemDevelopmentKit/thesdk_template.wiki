@@ -23,7 +23,7 @@ It is eveident that high level programming lanquages provide good tools for syst
 
 ## Project status in brief
 Most of the developement has been carried out for Python v3.6
-Matlab is in principle supported but because of limited resources, the matlab classes are really intheir infancy.
+Matlab is in principle supported but because of limited resources, the matlab classes are really in their infancy.
 
 ## Release schedule
 Being newbie in software project management. I currently propose two annual major release dates: Janauary 16, and June 14
@@ -33,3 +33,9 @@ Being newbie in software project management. I currently propose two annual majo
 * Support for Spectre circuit simulator
 * Interface classes for Berkeley Analog Generator
 * Interface class for Chisel3 RTL generator
+## A bit longer term term roadmap
+* (File) IO wrapper generators for rtl and analog simulators.
+* Server based RTL simulation enabling single-sample push-pull and multi-tool feedback simulations.
+* Collection of _general_ building blocks at least for sources and analyzers.
+* Implementation sharing. In principle, any block following the TheSDK module structure shouldbe pluggable to any TheSDK system descriptiopn.
+

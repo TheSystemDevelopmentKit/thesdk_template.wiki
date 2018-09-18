@@ -9,4 +9,4 @@ TheSDK supports the system design by "testing first" principle. Design is starte
 After the circuit is manufactured, it is intended that the signal sources and analyzers are replaces with measurement equipment, and the same tests are carried out for the actual hardware within the same framework.
 
 ## System modeling and design exploration
-It is eveident that usage of high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator and Chisel RTL generators to enable closed-loop design optimization and desing exploration with real hardware.
+It is eveident that high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator [BAG](https://github.com/ucb-art) and [Chisel3](https://github.com/freechipsproject/chisel3) RTL generators to enable closed-loop design optimization and desing exploration with real hardware.

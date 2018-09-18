@@ -7,7 +7,7 @@ TheSDK is a development and testing framework for electronic systems. It is prim
 TheSDK supports the system design by "testing first" principle. Design is started by writing a system test bench and simple model for the design under test with Python or Matlab. Gradually the implementation details are added to the DUT by introducing analog circuit model or RTL level descriptions of digital circuitry. Circuit level simulations are executed by calling external simulators like Spectre, Eldo or Questasim. This makes it possible to write the test cases and analyses for the system only once, and carry out the circuit developement with those tests from beginning to end.
 ### Modular system description with objects
 As TheSDK targets hardware modeling, every intance can bethought as a piece of equipment or hardware, as depicted below
- 
+ ![](https://github.com/TheSystemDevelopmentKit/thesdk_template/blob/master/doc/Pics/bitmaps/TheSDK_operation_principle.png)
 The object can contain almost anything, but it shoulld follow two principles.
 1. Inputs and outputs are pointers
 2. Object, i.e. isntance of a class has a method that takes the value of an input pointer, manipulates it and assigns it to the value of the output pointer.

@@ -10,3 +10,16 @@ After the circuit is manufactured, it is intended that the signal sources and an
 
 ## System modeling and design exploration
 It is eveident that high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator [BAG](https://github.com/ucb-art) and [Chisel3](https://github.com/freechipsproject/chisel3) RTL generators to enable closed-loop design optimization and desing exploration with real hardware.
+
+## Project status in brief
+Most of the developement has been carried out for Python v3.6
+Matlab is in principle supported but because of limited resources, the matlab classes are really intheir infancy.
+
+## Release schedule
+Being newbie in software project management. I currently propose two annual major release dates: Janauary 16, and June 14
+
+## Roadmap for the next major release
+* Support for Eldo circuit simulator
+* Support for Spectre circuit simulator
+* Interface classes for Berkeley Analog Generator
+* Interface class for Chisel3 RTL generator

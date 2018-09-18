@@ -16,7 +16,7 @@ This make is possible to first implement the connections between the objects, i.
 Reader is strongly encouraged to clone the repo and to run the simulations as described in the README. That is a simple example case in were a chain of inverters is simulated with python, verilog, and vhdl. Even you would not have access to rtl simulator, the python example is sufficient to demonstrate the operation principles of TheSDK.
 
 ### Measurements
-After the circuit or system is manufactured, it is intended that the signal sources and analyzers are replaces with measurement equipment, and the same tests are carried out for the actual hardware within the same framework.
+TheSDK aims for full support of measurements. The intended operation is that once the circuit or system is manufactured, the signal sources and analyzers of TheSDK model are replaced with measurement equipment, and the same tests are carried out for the actual hardware within the same framework. However, this requires a hardware driver libraries that are to be developed. V1.0 does not support measurements.
 
 ## System modeling and design exploration
 It is eveident that high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator [BAG](https://github.com/ucb-art) and [Chisel3](https://github.com/freechipsproject/chisel3) RTL generators to enable closed-loop design optimization and desing exploration with real hardware.

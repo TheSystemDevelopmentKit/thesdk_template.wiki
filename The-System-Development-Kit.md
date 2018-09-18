@@ -33,9 +33,8 @@ Being newbie in software project management. I currently propose two annual majo
 * Support for Spectre circuit simulator
 * Interface classes for Berkeley Analog Generator
 * Interface class for Chisel3 RTL generator
-For details, check
 
-[Release 1.1 project](https://github.com/orgs/TheSystemDevelopmentKit/projects/1)
+For details, check [Release 1.1 project](https://github.com/orgs/TheSystemDevelopmentKit/projects/1)
 
 ## A bit longer term term roadmap
 * (File) IO wrapper generators for rtl and analog simulators.

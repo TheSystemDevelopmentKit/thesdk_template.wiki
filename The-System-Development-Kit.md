@@ -28,11 +28,14 @@ Matlab is in principle supported but because of limited resources, the matlab cl
 ## Release schedule
 Being newbie in software project management. I currently propose two annual major release dates: Janauary 16, and June 14
 
-## Roadmap for the next major release
+## Roadmap for the next major release is roughly
 * Support for Eldo circuit simulator
 * Support for Spectre circuit simulator
 * Interface classes for Berkeley Analog Generator
 * Interface class for Chisel3 RTL generator
+For details, check
+[Release 1.1 project](https://github.com/orgs/TheSystemDevelopmentKit/projects/1)
+
 ## A bit longer term term roadmap
 * (File) IO wrapper generators for rtl and analog simulators.
 * Server based RTL simulation enabling single-sample push-pull and multi-tool feedback simulations.

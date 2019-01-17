@@ -35,11 +35,9 @@ Two annual release dates are currently planned: January 16, and June 14.
 * Interface classes for Berkeley Analog Generator
 * Interface class for Chisel3 RTL generator
 
-For details, check [Release 1.1 project](https://github.com/orgs/TheSystemDevelopmentKit/projects/1)
+For details, check the "Release" projects
 
 ## A bit longer term roadmap
 * (File) IO wrapper generators for rtl and analog simulators.
 * Server based RTL simulation enabling single-sample push-pull and multi-tool feedback simulations.
-* Collection of _general_ building blocks at least for sources and analyzers.
-* Implementation sharing. In principle, any block following the TheSDK module structure should be pluggable to any TheSDK system description.
 

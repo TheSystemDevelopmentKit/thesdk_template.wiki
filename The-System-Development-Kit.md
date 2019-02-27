@@ -41,3 +41,5 @@ For details, check the "Release" projects
 * (File) IO wrapper generators for rtl and analog simulators.
 * Server based RTL simulation enabling single-sample push-pull and multi-tool feedback simulations.
 
+## Related 
+Site https://github.com/TheSDK-blocks is a intended to distribute TheSDK-compatible, relatively general circuuit models.

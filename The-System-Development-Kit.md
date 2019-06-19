@@ -23,22 +23,27 @@ Reader is strongly encouraged to clone the repository and to run the simulations
 It is evident that high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator [BAG](https://github.com/ucb-art) and [Chisel3](https://github.com/freechipsproject/chisel3) RTL generators to enable closed-loop design optimization and desing exploration with real hardware.
 
 ## Project status in brief
-Most of the developement has been carried out for Python v3.6
-Matlab is in principle supported but because of limited resources, the matlab classes are really in their infancy.
+Release v1.2 (14.6.2019->19.6.2019)
+* Main progress: Automated test-bench generation supported by verilog.testbench package. Structured naming makes it possible to hide most of the test-bench configuration stuff to be taken cere of automatically. See: https://github.com/TheSystemDevelopmentKit/inverter for example source
+* Two verilog io types "sample" and "event". "Events" are assigned on determined time instant.
+ See: https://github.com/TheSystemDevelopmentKit/inverter
+* Development has been carried out for Python v3.6
+* Matlab is notcurrently supported. Matlab packages are lagging too much behind the Python development branch. If interested, feel free to re-write the Python structure for Matlab.
+* VHDL is not supported in v1.2. Verilog packages deviated too much from VHDL. Verilog methodology could be copied directly for VHDL, but is not done due to lack of resources. Common parts (like file io), should be isolated to independent packages.
 
 ## Release schedule
 Two annual release dates are currently planned: January 16, and June 14.
 
 ## Roadmap for the next major release is roughly
+* Interface class for Chisel3 RTL generator
+* Support for VHDL
 * Support for Eldo circuit simulator
 * Support for Spectre circuit simulator
 * Interface classes for Berkeley Analog Generator
-* Interface class for Chisel3 RTL generator
 
 For details, check the "Release" projects
 
 ## A bit longer term roadmap
-* (File) IO wrapper generators for rtl and analog simulators.
 * Server based RTL simulation enabling single-sample push-pull and multi-tool feedback simulations.
 
 ## Related 

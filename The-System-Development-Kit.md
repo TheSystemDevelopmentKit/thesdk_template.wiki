@@ -28,9 +28,8 @@ Release v1.3 (16.1.2020->24.1.2020)
 * Support for Mentor Graphics Eldo analog simulator through eldo module. See: https://github.com/TheSystemDevelopmentKit/inverter
 * Initiated documentation with docstrings. Html documentation provided for entities with ./configure && make doc, or by running make html in entities doc directory.
 
-* CUrrently supported models: Python, verilog, VHDL and eldo netlists.
+* Currently supported models: Python, verilog, VHDL and eldo netlists.
 * Development has been carried out for Python v3.6
-
 
 ## Release schedule
 Two annual release dates are currently planned: January 16, and June 14.

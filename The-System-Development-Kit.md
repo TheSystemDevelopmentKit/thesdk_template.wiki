@@ -45,4 +45,4 @@ For details, check the "Release" projects
 * Server based RTL simulation enabling single-sample push-pull and multi-tool feedback simulations.
 
 ## Related 
-Site https://github.com/TheSDK-blocks is a intended to distribute TheSDK-compatible, relatively general circuuit models.
+Site https://github.com/TheSDK-blocks is a intended to distribute TheSDK-compatible, relatively general circuit models.

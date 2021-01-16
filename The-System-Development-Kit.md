@@ -23,6 +23,12 @@ Reader is strongly encouraged to clone the repository and to run the simulations
 It is evident that high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator [BAG](https://github.com/ucb-art) and [Chisel3](https://github.com/freechipsproject/chisel3) RTL generators to enable closed-loop design optimization and desing exploration with real hardware.
 
 ## Project status in brief
+Release v1.5 (16.1.2021)
+* Main progress: This is mainly an bugfix and documantation improvement release.
+( See: https://github.com/TheSystemDevelopmentKit/thesdk_template)
+* Currently supported models: Python, verilog, VHDL, eldo and spectre netlists.
+* Development has been carried out for Python v3.6
+
 Release v1.4 (14.6.2020->7.10.2020)
 * Main progress: Support for Mentor graphics eldo and Cadence spectre merged to common 'spice' module 
 ( See: https://github.com/TheSystemDevelopmentKit/inverter or the thesdk_template)
@@ -36,7 +42,7 @@ Release v1.3 (16.1.2020->24.1.2020)
 
 ## Release schedule
 Two annual release dates are currently planned: January 16, and June 14.
-Modification branches for next release should be named v1-5_RC
+Modification branches for next release should be named v1.6_RC
 
 ## Roadmap for the next major release is roughly
 * Support for Spectre AC analysis waveforms.

@@ -24,8 +24,10 @@ It is evident that high level programming lanquages provide good tools for syste
 
 ## Project status in brief
 Release v1.5 (16.1.2021)
-* Main progress: This is mainly an bugfix and documantation improvement release.
+* Main progress: This is mainly an bugfix and documentation improvement release.
 ( See: https://github.com/TheSystemDevelopmentKit/thesdk_template)
+  * initentity now initializes the minimum barebone buffer. Use of more complex template is optional.
+  * Python dependency installations now optionally upgrade already installed packages.
 * Currently supported models: Python, verilog, VHDL, eldo and spectre netlists.
 * Development has been carried out for Python v3.6
 

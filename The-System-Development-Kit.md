@@ -54,7 +54,7 @@ Release v1.3 (16.1.2020->24.1.2020)
 
 ## Release schedule
 Two annual release dates are currently planned: January 16, and June 14.
-Modification branches for next release should be named v1.6_RC
+Modification branches for next release should be named v1.7_RC
 
 ## Roadmap for the next major release is roughly
 * Speedup for event type spice IO handling

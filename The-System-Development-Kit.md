@@ -23,6 +23,19 @@ Reader is strongly encouraged to clone the repository and to run the simulations
 It is evident that high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator [BAG](https://github.com/ucb-art) and [Chisel3](https://github.com/freechipsproject/chisel3) RTL generators to enable closed-loop design optimization and desing exploration with real hardware.
 
 ## Project status in brief
+
+Release v1.7 (20.1.2022)
+* Main progress:
+( See: https://github.com/TheSystemDevelopmentKit/thesdk_template)
+* Improved documentation in spice
+* Unified IO file handling in all analog simulators
+* Improved intermediate file cleanups.
+* Possibility to save the state of an entity to a binary file and read it back.
+* Colored log messages for improved clarity.
+* File cache flushing speeds up rtl simulations.
+* Custom rtl simulator dofile locations and possibility to control the content of the dofile from Entity.
+* Improved parallel run execution.
+
 Release v1.6 (11.8.2021)
 * Main progress:
 ( See: https://github.com/TheSystemDevelopmentKit/thesdk_template)

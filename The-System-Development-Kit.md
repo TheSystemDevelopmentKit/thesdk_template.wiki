@@ -29,6 +29,7 @@ Release v1.7 (20.1.2022)
 ( See: https://github.com/TheSystemDevelopmentKit/thesdk_template)
 * Improved documentation in spice
 * Unified IO file handling in all analog simulators
+* Speed up of event-bsed IO fiel handling.
 * Improved intermediate file cleanups.
 * Possibility to save the state of an entity to a binary file and read it back.
 * Colored log messages for improved clarity.

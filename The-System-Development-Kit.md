@@ -22,6 +22,11 @@ Reader is strongly encouraged to clone the repository and to run the simulations
 ## System modeling and design exploration
 It is evident that high level programming lanquages provide good tools for system modeling. In addition, it is intended to develop interface classes for Berkeley Analog Generator [BAG](https://github.com/ucb-art) and [Chisel3](https://github.com/freechipsproject/chisel3) RTL generators to enable closed-loop design optimization and desing exploration with real hardware.
 
+## Documentation
+Documentation can be found here
+https://thesystemdevelopmentkit.github.io/docs/index.html
+
+
 ## Project status in brief
 
 Release v1.7 (20.1.2022)

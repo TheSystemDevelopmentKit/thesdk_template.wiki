@@ -76,6 +76,7 @@ Two annual release dates are currently planned: January 16, and June 14.
 Modification branches for next release should be named v1.7_RC
 
 ## Roadmap for the next major release is roughly
+* Docstrings documentation with CI
 * Support for Verilator
 * Support for ADS momentum field simulator.
 * Interface class for Chisel3 RTL generator

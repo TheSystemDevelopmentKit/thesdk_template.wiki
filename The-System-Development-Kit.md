@@ -31,10 +31,14 @@ https://thesystemdevelopmentkit.github.io/docs/index.html
 Release v1.8 (3.8.2022)
 * Main progress:
 ( See: https://github.com/TheSystemDevelopmentKit/thesdk_template)
-* Improved documentation: Core block documented with CI/CD at
+* Improved documentation: Core blocks documented with CI/CD at
 [https://thesystemdevelopmentkit.github.io/docs/index.html](https://thesystemdevelopmentkit.github.io/docs/index.html)
 * ADS simulator interface module.
-* Minor bugfixes
+* Speedup for module addition to Python path
+* Support for parametrized netlists
+* Custom source locatoins for RTL simulations
+* Bugfixes for VHDL simulations
+* Several bugfixes for spice simulations
 
 Release v1.7 (20.1.2022)
 * Main progress:
@@ -83,9 +87,9 @@ Two annual release dates are currently planned: January 16, and June 14.
 Modification branches for next release should be named v1.8_RC
 
 ## Roadmap for the next major release is roughly
-* Docstrings documentation with CI
 * Support for Verilator
-* Support for ADS momentum field simulator.
+* Improved support for vhdl/verilog mixed language simulations.
+* Suport for CoCoTb
 * Interface class for Chisel3 RTL generator
 * Interface classes for Berkeley Analog Generator (currently works without)
 

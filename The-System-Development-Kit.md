@@ -28,6 +28,13 @@ https://thesystemdevelopmentkit.github.io/docs/index.html
 
 
 ## Project status in brief
+Release v1.8 (3.8.2022)
+* Main progress:
+( See: https://github.com/TheSystemDevelopmentKit/thesdk_template)
+* Improved documentation: Core block documented with CI/CD at
+[https://thesystemdevelopmentkit.github.io/docs/index.html](https://thesystemdevelopmentkit.github.io/docs/index.html)
+* ADS simulator interface module.
+* Minor bugfixes
 
 Release v1.7 (20.1.2022)
 * Main progress:
